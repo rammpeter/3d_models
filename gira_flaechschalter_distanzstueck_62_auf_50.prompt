@@ -1,0 +1,12 @@
+Baue eine STL-Datei
+Ein quadratischer Rahmen. Außenmaß 62mm, Innenmaß 50 mm.
+Die Außenecken sind abgerundet mit Radius = 5mm
+Die Höhe ist 5,5mm. Außenmaß 62mm, Innenmaß 40 mm.
+Die Außenecken sind abgerundet mit Radius = 5mm
+Die Höhe ist 5,5mm.
+Auf der Oberseite ist innen eine Aussparung von 4mm Tiefe.
+Die Aussparung ist quadratisch und auf allen Seite gleich zentriert.
+Die Innenweite der Aussparung ist genau 50mm.
+Alle scharfen Kanten sollten leicht abgerundet sein mit Radius = 0,4 mm.
+Bewusst scharf gelassen: die einspringenden Innenecken, also die vier senkrechten Ecken von Aussparung und Öffnung sowie der Übergang vom Aussparungsboden zur Wand. Eine Rundung würde dort Material hinzufügen, und ein 50-mm-Teil mit scharfen Ecken würde nicht mehr ganz hineinpassen.
+
